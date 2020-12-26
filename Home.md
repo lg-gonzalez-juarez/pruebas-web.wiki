@@ -94,30 +94,32 @@ rm -rf .sass-cache/
 rm -rf _site/
 rm Gemfile.lock 
 
+# section 4
+~~~
 git status 
 git add *
 git commit -m"add all"
 git config --global user.email "lg.gonzalez.juarez@gmail.com"
 git config --global user.name "lg-gonzalez-juarez"
 git commit -m"add all"
-   86  git push 
-   87  git status 
-   88  gedit .gitignore
-   89  git status 
-   90  git add .gitignore 
-   91  git commit -m"add .gitignore" 
-   92  git push 
-   93  cd ..
-   94  git clone https://github.com/git/git
-   95  cd 
-   96  ls
-   97  gedit .bashrc-asrob 
-   98  cd repos/pruebas-web/
-   99  ls
-  100  cd repos/
-  101  ls
-  102  cd pruebas-web/
-  103  ls
+git push 
+git status 
+  gedit .gitignore
+  git status 
+  git add .gitignore 
+  git commit -m"add .gitignore" 
+  git push 
+  cd ..
+  git clone https://github.com/git/git
+  cd 
+  ls
+  gedit .bashrc-asrob 
+  cd repos/pruebas-web/
+  ls
+  cd repos/
+  ls
+  cd pruebas-web/
+  ls
   ls *.md
   gedit index.md
   gedit elements.md 
@@ -141,7 +143,7 @@ bundle exec jekyll serve
 cd repos/
 bundle exec jekyll serve
 git clone https://github.com/git/git
-  123  git push 
+git push 
 cd pruebas-web/
 ls
 git push 
@@ -161,8 +163,8 @@ gedit README.md
 ls *.md
 gedit generic.md
 gedit index.md
-  143  git push 
-  144  bundle exec jekyll serve
+git push 
+bundle exec jekyll serve
 git commit -m"add .gitignore" 
 git commit
 ls *.md
@@ -193,3 +195,5 @@ git log -n 2
 git push
  history
 history > ~/ficherito
+
+~~~
