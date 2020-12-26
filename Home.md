@@ -15,11 +15,11 @@ cd pruebas-web/
 ls
 ~~~
 
-
-history 
-reset
-echo "cd repos" > comandos.sh
-cd repos/pruebas-web/
+# section 2
+    history 
+    reset
+    echo "cd repos" > comandos.sh
+    cd repos/pruebas-web/
 
 cd
 gedit comandos.sh 
