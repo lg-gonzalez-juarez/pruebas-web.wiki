@@ -3,6 +3,7 @@
 secction 1
 
 `ifconfig 
+
 wget https://raw.githubusercontent.com/asrob-uc3m/tutoriales/master/assets/dotfiles/.bashrc-asrob -O ~/.bashrc-asrob
 cp ~/.bashrc ~/.bashrc.orig
 echo "source ~/.bashrc-asrob" >> ~/.bashrc
