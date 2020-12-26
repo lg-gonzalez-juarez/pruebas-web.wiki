@@ -1,5 +1,7 @@
 # commands
 
+secction 1
+`
 ifconfig 
 wget https://raw.githubusercontent.com/asrob-uc3m/tutoriales/master/assets/dotfiles/.bashrc-asrob -O ~/.bashrc-asrob
 cp ~/.bashrc ~/.bashrc.orig
@@ -12,7 +14,7 @@ rm -rf forty-jekyll-theme/
 ls
 cd pruebas-web/
 ls
-
+`
 
 history 
 reset
@@ -91,12 +93,13 @@ git status
 rm -rf .sass-cache/
 rm -rf _site/
 rm Gemfile.lock 
+
 git status 
 git add *
-   82  git commit -m"add all"
-   83  git config --global user.email "lg.gonzalez.juarez@gmail.com"
-   84  git config --global user.name "lg-gonzalez-juarez"
-   85  git commit -m"add all"
+git commit -m"add all"
+git config --global user.email "lg.gonzalez.juarez@gmail.com"
+git config --global user.name "lg-gonzalez-juarez"
+git commit -m"add all"
    86  git push 
    87  git status 
    88  gedit .gitignore
@@ -118,23 +121,26 @@ git add *
   ls *.md
   gedit index.md
   gedit elements.md 
+
   git push
   git status 
   git commit -a
 
-  110  cd repos/pruebas-web/
-  111  cd ..
-  112  comandos
+ cd repos/pruebas-web/
+ cd ..
+
+ comandos
 git clone https://github.com/git/git
 git push 
 ls
-  116  cd ..
- git push 
- git status 
- bundle exec jekyll serve
-  cd repos/
-  bundle exec jekyll serve
-  122  git clone https://github.com/git/git
+cd ..
+ 
+git push 
+git status 
+bundle exec jekyll serve
+cd repos/
+bundle exec jekyll serve
+git clone https://github.com/git/git
   123  git push 
 cd pruebas-web/
 ls
