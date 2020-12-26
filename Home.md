@@ -1,9 +1,8 @@
 # commands
 
 secction 1
-
-`ifconfig 
-
+~~~
+ifconfig 
 wget https://raw.githubusercontent.com/asrob-uc3m/tutoriales/master/assets/dotfiles/.bashrc-asrob -O ~/.bashrc-asrob
 cp ~/.bashrc ~/.bashrc.orig
 echo "source ~/.bashrc-asrob" >> ~/.bashrc
@@ -13,7 +12,9 @@ cd repos/
 rm -rf forty-jekyll-theme/
 ls
 cd pruebas-web/
-ls`
+ls
+~~~
+
 
 history 
 reset
